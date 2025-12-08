@@ -39,7 +39,7 @@ uint8_t I2C_SDA_READ(void)
     return digitalRead(SDA_PIN);      
 }
 
-void I2C_delay_usec(uint32_t us)
+void I2C_HAL_delay_usec(uint32_t us)
 {
     delayMicroseconds(us);              
 }
